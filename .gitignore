@@ -1,0 +1,28 @@
+# Ambiente virtual e caches do Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Banco de dados local e modelos treinados (cada pessoa gera o seu)
+data/*.db
+data/*.db-journal
+data/*.joblib
+
+# Segredos e configurações locais
+.env
+.streamlit/secrets.toml
+
+# Sistema operacional / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
