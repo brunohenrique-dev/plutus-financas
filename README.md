@@ -60,9 +60,6 @@ automatizados e integração contínua.
 | **Relatórios** | **Boas-vindas** |
 | ![Relatórios](docs/screenshots/07-relatorios.png) | ![Boas-vindas](docs/screenshots/00-boas-vindas.png) |
 
-> 📘 **Guia completo em PDF** (para iniciantes): [docs/GUIA.pdf](docs/GUIA.pdf). Explica como publicar
-> no GitHub, como rodar, como o projeto foi construído e como apresentá-lo no LinkedIn.
-
 ## 🚀 Como rodar
 
 Pré-requisito: **Python 3.12 ou mais novo** ([python.org](https://www.python.org/downloads/)).
@@ -135,7 +132,7 @@ plutus-financas/
 ├── data/exemplos/          # 3 extratos CSV fictícios em formatos diferentes
 ├── tests/                  # testes com pytest
 ├── scripts/                # gerar exemplos, tirar prints e gravar o GIF
-├── docs/                   # prints, relatório de exemplo e guia em PDF
+├── docs/                   # prints e relatório de exemplo
 ├── Dockerfile
 └── pyproject.toml          # dependências e configuração das ferramentas
 ```

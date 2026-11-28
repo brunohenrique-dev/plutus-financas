@@ -26,3 +26,4 @@ data/*.joblib
 Thumbs.db
 .vscode/
 .idea/
+docs/GUIA.pdf
